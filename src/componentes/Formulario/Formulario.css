@@ -1,0 +1,22 @@
+.formulario{
+    display: flex;
+    justify-content: center;
+    margin: 80px 0;
+
+}
+
+.formulario form{
+    max-width: 80%;
+    background-color: #F6F6F6;
+    border-radius: 20px;
+    padding: 33px 96px;
+    border: 1px solid #000;
+    box-shadow: 7px 7px 15px rgba(0, 0, 0, 0.08);
+}
+
+.formulario h2{
+    font-size: 32px;
+    color: #212121;
+    font-weight: 400;
+    font-family: 'Prata';
+}
